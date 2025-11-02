@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TypeScript Basics</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #3178c6;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+    section {
+      padding: 1.5rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: #3178c6;
+    }
+    code {
+      background: #eef2f7;
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.95em;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TypeScript Basics</h1>
+    <p>A quick guide to understanding TypeScript fundamentals</p>
+  </header>
+
+  <section>
+    <h2>What is TypeScript?</h2>
+    <p>
+      TypeScript is a <strong>superset of JavaScript</strong> that adds static typing.
+      It helps developers write more reliable and maintainable code by catching errors early during development.
+    </p>
+
+    <h2>Basic Types</h2>
+    <pre><code>let isDone: boolean = true;
+let age: number = 25;
+let name: string = "Deepak";
+let skills: string[] = ["AWS", "TypeScript", "Security"];</code></pre>
+
+    <h2>Interfaces</h2>
+    <pre><code>interface User {
+  name: string;
+  age: number;
+}
+const user: User = { name: "Alice", age: 30 };</code></pre>
+
+    <h2>Functions</h2>
+    <pre><code>function add(a: number, b: number): number {
+  return a + b;
+}</code></pre>
+
+    <h2>Classes</h2>
+    <pre><code>class Person {
+  constructor(public name: string, public age: number) {}
+  greet() {
+    console.log(`Hello, I'm ${this.name}`);
+  }
+}</code></pre>
+
+    <h2>Generics</h2>
+    <pre><code>function identity&lt;T&gt;(value: T): T {
+  return value;
+}</code></pre>
+
+    <h2>Learn More</h2>
+    <ul>
+      <li><a href="https://www.typescriptlang.org/docs/" target="_blank">Official TypeScript Docs</a></li>
+      <li><a href="https://www.typescriptlang.org/play" target="_blank">TypeScript Playground</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Created by Deepak | Hosted on GitHub Pages</p>
+  </footer>
+</body>
+</html>
